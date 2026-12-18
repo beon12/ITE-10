@@ -1,0 +1,110 @@
+:root {
+    --bg-image: ("background.jpg");
+    --overlay: rgba(0, 0, 0, 0.45);
+    --box-color: rgba(0, 0, 0, 0.3);
+    --text-color: white;
+
+    --font-main: 'Inter', sans-serif;
+
+    --page-padiing: 20px 50px;
+    --radius: 6px;
+
+    --photo-width: 160px;
+    --photo-height: 123px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ body {
+    font-family: var(--font-main);
+    font-weight: 300;
+    color: var(--text-color);
+    background-image: var(--bg-image);
+    background-size: cover;  
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    min-height: 100vh;
+ }
+
+ .page {
+    background-color: var(--overlay);
+    min-height: 100vh;
+    padding: var(--page-padding);
+ }
+
+ header {
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .title {
+    font-size: 32px;
+    line-height: 36px;
+    font-weight: 300;
+    border-bottom: 1px solid var(--text-color);
+    padding-bottom: 4px;
+    height: fit-content;
+ }
+
+ .about {
+    font-size: 32px;
+    font-weight: 300;
+    border-bottom: 1px solid var(--text-color);
+    padding: 0 20px 4px 20px;
+    height: fit-content;
+    margin-top: 25px;
+ }
+
+ .intro {
+    font-size: 18px;
+    line-height: 22px;
+    width: 840px;
+    max-width: 100%;
+    margin-top: 15px;
+    margin-bottom: 45px;
+ }
+
+.card {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 12px;    
+}
+
+.card image {
+    width: var(--photo-width);
+    height: var(--photo-height);
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+.card-text {
+    flex: 1;
+    background-color: var(--box-color);
+    border-radius: var(--radius);
+    padding: 10px 25px 10px 12px;
+}
+
+.card-text h2 {
+    font-size: 24px;
+    font-weight: 300;
+    margin-bottom:  4px;
+}
+
+.card-text p {
+    font-size: 14px;
+    line-height: 18px;
+    width: 6808px;
+    max-width: 100%;
+}
+
+footer{
+    margin-top: 35px;
+    font-size: 14px;
+    line-height: 18px;
+}
+
